@@ -1,0 +1,1 @@
+export { CopyrightYear } from './CopyrightYear'
