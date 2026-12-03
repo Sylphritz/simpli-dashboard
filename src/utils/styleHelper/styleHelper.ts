@@ -1,6 +1,6 @@
-import { clsx } from 'clsx'
+import { ClassValue, clsx } from 'clsx'
 import { twMerge } from 'tailwind-merge'
 
-export const cn = (...args: (string | undefined)[]) => {
-  return twMerge(clsx(args))
+export function cn(...classes: ClassValue[]) {
+  return twMerge(clsx(classes))
 }
